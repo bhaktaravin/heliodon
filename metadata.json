@@ -1,0 +1,6 @@
+{
+  "name": "Heliodon",
+  "description": "Interactive 3D architectural sun-path, cast-shadow, and daylight exposure simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
